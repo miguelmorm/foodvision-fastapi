@@ -57,13 +57,18 @@ docker build -t foodvision .
 docker run -p 8000:8000 foodvision
 ```
 
+### 3. Open FastAPI UI
+Visit:
+
+```
+http://127.0.0.1:8000
+```
 ### 3. Open API docs
 Visit:
 
 ```
 http://127.0.0.1:8000/docs
 ```
-
 ---
 
 ## API Endpoints
